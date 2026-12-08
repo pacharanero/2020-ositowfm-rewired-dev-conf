@@ -1,5 +1,5 @@
-# Open Source Is The Only Way For Medicine
+# Open source is the only way for medicine
 
-@ Rewired Health Developer Conference 2020
+The deck has moved to [slides.marcusbaw.com](https://slides.marcusbaw.com/2020-ositowfm-rewired-dev-conf/). See its [talk page](https://marcusbaw.com/presentations/2020/ositowfm-rewired-dev-conf/).
 
-An updated version of the OSITOWFM talk
+[Current source](https://github.com/pacharanero/presentations/tree/live/2020-ositowfm-rewired-dev-conf).
